@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StrictLock</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="app">
+      <!-- Sidebar -->
+
+      <aside class="sidebar">
+        <div class="logo">
+          <div class="logoIcon">🛡</div>
+
+          <div>
+            <h2>StrictLock</h2>
+
+            <p>Protection First</p>
+          </div>
+        </div>
+
+        <nav>
+          <button id="dashboardBtn" class="active">🏠 Dashboard</button>
+
+          <button id="appsBtn">🔒 Lock Apps</button>
+
+          <button id="websiteBtn">🌐 Website Block</button>
+
+          <button id="timerBtn">⏱ Timer</button>
+
+          <button id="activityBtn">📊 Activity</button>
+
+          <button id="settingsBtn">⚙ Settings</button>
+        </nav>
+      </aside>
+
+      <!-- Main -->
+
+      <main>
+        <div id="pageContainer"></div>
+      </main>
+    </div>
+
+    <script src="js/renderer.js"></script>
+  </body>
+</html>
